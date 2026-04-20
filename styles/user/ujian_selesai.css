@@ -1,0 +1,139 @@
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --cyan-dark: #0891b2;
+    --emerald: #10b981;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --danger: #ef4444;
+}
+
+/* Reset & Base Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Disamakan dengan background index/dashboard */
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text-dark);
+}
+
+.result-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+/* Card Styling (Efek Glassmorphism) */
+.result-card {
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+/* Icon Status */
+.icon-status {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    margin: 0 auto;
+}
+
+.icon-lulus {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3);
+}
+
+.icon-gagal {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    box-shadow: 0 10px 20px rgba(239, 68, 68, 0.3);
+}
+
+/* Kotak Data Peserta (Transparan elegan) */
+.peserta-box {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 16px;
+    padding: 16px 24px;
+    min-width: 250px;
+    backdrop-filter: blur(5px);
+}
+
+/* Kotak Info Kelulusan */
+.status-box {
+    padding: 24px;
+    border-radius: 16px;
+    border-left: 5px solid transparent;
+}
+
+.box-lulus {
+    background: rgba(16, 185, 129, 0.1); /* Emerald transparan */
+    border-left-color: #10b981;
+}
+
+.box-gagal {
+    background: rgba(239, 68, 68, 0.1); /* Red transparan */
+    border-left-color: #ef4444;
+}
+
+/* Typography Custom Colors */
+.text-emerald { color: #059669 !important; }
+.text-dark-emerald { color: #064e3b !important; }
+.text-danger { color: #dc2626 !important; }
+.text-dark-danger { color: #7f1d1d !important; }
+
+/* Buttons (Pill Shaped & Gradients) */
+.btn-sigma-success {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    color: white;
+    border: none;
+    border-radius: 50rem; /* Mengubah jadi bentuk kapsul membulat */
+    padding: 12px 28px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 15px rgba(16, 185, 129, 0.2);
+}
+
+.btn-sigma-success:hover {
+    background: linear-gradient(135deg, #047857 0%, #059669 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px rgba(16, 185, 129, 0.3);
+}
+
+.btn-outline-secondary {
+    border: 2px solid #cbd5e1;
+    color: #475569;
+    background: transparent;
+    border-radius: 50rem; /* Mengubah jadi bentuk kapsul membulat */
+    padding: 12px 28px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+    background: #f1f5f9;
+    color: #1e293b;
+    border-color: #94a3b8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .peserta-box {
+        width: 100%;
+        display: block !important;
+    }
+}

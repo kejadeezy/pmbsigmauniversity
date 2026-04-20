@@ -1,0 +1,122 @@
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --admin-primary: #1e3c72;
+    --admin-secondary: #2a5298;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+}
+
+/* ===== BACKGROUND BODY ===== */
+body {
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+}
+
+.dashboard-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== HERO HEADER ===== */
+.hero-card {
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.greet-admin {
+    background: linear-gradient(135deg, var(--admin-primary) 0%, var(--admin-secondary) 100%);
+}
+
+.text-admin-primary {
+    color: var(--admin-primary) !important;
+}
+
+.icon-box-header {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Ornamen Lingkaran Kaca */
+.circle-ornament {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    z-index: 0;
+}
+.ornament-1 { width: 180px; height: 180px; top: -80px; right: -30px; }
+.ornament-2 { width: 80px; height: 80px; bottom: -20px; left: 10%; }
+
+/* ===== MAIN CARD (GLASSMORPHISM) ===== */
+.main-card {
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* ===== FORM CUSTOMIZATION ===== */
+.input-group-text {
+    border: 1px solid #e2e8f0;
+}
+
+.custom-input {
+    border: 1px solid #e2e8f0;
+    font-size: 0.9rem;
+    box-shadow: none !important;
+    background: #f8fafc;
+    color: var(--text-dark);
+}
+
+.custom-input:focus {
+    border-color: #06b6d4;
+    background: #ffffff;
+}
+
+/* Menyorot ikon dan border saat input aktif */
+.input-group:focus-within .input-group-text,
+.input-group:focus-within .custom-input {
+    border-color: #06b6d4;
+}
+
+textarea.custom-input {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ===== BUTTONS ===== */
+.btn-cyan {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-cyan:hover {
+    background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(6, 182, 212, 0.3);
+}
+
+.btn-outline-secondary {
+    border: 1px solid #cbd5e1;
+    color: #475569;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+    background: #f1f5f9;
+    color: #1e293b;
+    border-color: #94a3b8;
+}

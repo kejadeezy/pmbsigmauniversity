@@ -1,0 +1,47 @@
+/* ===== GLOBAL FOOTER SETTINGS ===== */
+.footer-sigma {
+    background-color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    border-top: 1px solid #e2e8f0;
+    margin-top: auto;
+}
+
+/* Ukuran teks dikecilkan agar hemat ruang */
+.text-sm {
+    font-size: 0.82rem;
+    line-height: 1.4;
+}
+
+.text-cyan {
+    color: #06b6d4;
+}
+
+/* ===== BRANDING ===== */
+.footer-logo {
+    height: 35px; /* Dikecilkan agar selaras dengan header */
+    width: auto;
+}
+
+/* ===== SOCIAL MEDIA BUTTONS ===== */
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px; /* Dipersempit dari 42px */
+    height: 32px; /* Dipersempit dari 42px */
+    background-color: #f8fafc;
+    color: #4b5563;
+    border-radius: 50%;
+    font-size: 0.95rem; /* Ukuran ikon di dalam dikecilkan */
+    text-decoration: none;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background: linear-gradient(135deg, #06b6d4, #10b981);
+    color: #ffffff;
+    transform: translateY(-2px);
+    border-color: transparent;
+    box-shadow: 0 4px 10px rgba(6, 182, 212, 0.2);
+}

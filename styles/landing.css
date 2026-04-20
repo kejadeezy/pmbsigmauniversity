@@ -1,0 +1,192 @@
+/* ===== GLOBAL SETTINGS ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.fw-extrabold { font-weight: 800; }
+.text-sm { font-size: 0.9rem; }
+.text-xs { font-size: 0.75rem; }
+.line-height-sm { line-height: 1.2; }
+.py-6 { padding-top: 5rem; padding-bottom: 5rem; }
+
+/* ===== CUSTOM COLORS ===== */
+.text-cyan { color: #06b6d4; }
+.text-success { color: #10b981; }
+.text-warning { color: #f59e0b; }
+
+.bg-light-cyan { background-color: #ecfeff; }
+.bg-light-success { background-color: #ecfdf5; }
+.bg-light-warning { background-color: #fffbeb; }
+.bg-light-happy { background-color: #f0fdfa; }
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .05);
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #4b5563 !important;
+    font-size: 0.95rem;
+}
+
+.nav-link:hover {
+    color: #06b6d4 !important;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    color: #fff;
+    padding: 100px 0;
+}
+
+.hero-bg-accent-1 {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    top: -50px;
+    right: -50px;
+}
+
+.hero-bg-accent-2 {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 30px;
+    bottom: 50px;
+    left: 10%;
+    transform: rotate(20deg);
+}
+
+.alert-badge {
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.text-highlight {
+    color: #fbbf24;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== HERO BUTTON ===== */
+.btn-light-success {
+    background-color: #fff;
+    color: #10b981;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.btn-light-success:hover {
+    background-color: transparent;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-outline-light {
+    border-radius: 50px;
+    border-width: 2px;
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== HERO IMAGE ===== */
+.bg-white-op {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+.hero-img-wrapper img {
+    transition: 0.5s ease;
+}
+
+.hero-img-wrapper:hover img {
+    transform: scale(1.02);
+}
+
+/* ===== SECTION GENERAL ===== */
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    background: #10b981;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* ===== FITUR ===== */
+.icon-feat {
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+/* ===== CARD JALUR ===== */
+.card-jalur-modern {
+    border-radius: 25px;
+    transition: all 0.4s ease;
+    background: #fff;
+}
+
+.card-jalur-modern:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(6, 182, 212, 0.1) !important;
+}
+
+.icon-jalur-bright {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #06b6d4, #10b981);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    margin: 0 auto;
+    box-shadow: 0 10px 20px rgba(6, 182, 212, 0.2);
+}
+
+.btn-cyan {
+    background-color: #06b6d4;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.btn-cyan:hover {
+    background-color: #0891b2;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(6, 182, 212, 0.3);
+}   

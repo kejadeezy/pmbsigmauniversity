@@ -1,0 +1,126 @@
+/* sidebar.css */
+:root {
+    --sidebar-width: 260px;
+    --primary-cyan: #06b6d4;
+    --dark-blue: #0e7490;
+    --cyan-light: #ecfeff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8fafc;
+    overflow-x: hidden;
+}
+
+/* Sidebar Layout */
+.sidebar-sigma {
+    width: var(--sidebar-width);
+    height: 100vh;
+    position: fixed;
+    z-index: 1050;
+    top: 0;
+    left: 0;
+    background-color: #ffffff;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+}
+
+.main-content {
+    margin-left: var(--sidebar-width) !important;
+    width: calc(100% - var(--sidebar-width)); 
+    padding: 2rem;
+    min-height: 100vh;
+    display: block;
+}
+
+/* Typography Helpers */
+.x-small { font-size: 0.75rem; }
+.text-cyan { color: var(--primary-cyan) !important; }
+.bg-cyan-light { background-color: var(--cyan-light); }
+
+/* Nav Links Base */
+.sidebar-nav .nav-link {
+    color: #64748b !important;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 12px 15px;
+    position: relative;
+    width: 100%;
+    transition: all 0.3s ease;
+    background: transparent;
+    border: none;
+}
+
+/* Garis Bawah (Underline Cyan) */
+.sidebar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 15px;
+    width: 0;
+    height: 3px;
+    background-color: var(--primary-cyan);
+    border-radius: 2px;
+    transition: width 0.3s ease;
+}
+
+.sidebar-nav .nav-link:hover, 
+.sidebar-nav .nav-link.active {
+    color: var(--primary-cyan) !important;
+}
+
+.sidebar-nav .nav-link:hover::after,
+.sidebar-nav .nav-link.active::after {
+    width: 40px; 
+}
+
+/* Dropdown Sub-Menu Styling */
+.sub-menu-container {
+    padding-left: 2.2rem; /* Jarak agar ikon selaras dengan panah dropdown */
+}
+
+.nav-link-sub {
+    display: flex; /* Flexbox agar ikon dan teks sejajar vertikal */
+    align-items: center;
+    padding: 8px 12px;
+    margin-bottom: 4px;
+    font-size: 0.85rem;
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.nav-link-sub i {
+    font-size: 1rem;
+    transition: transform 0.3s ease; /* Animasi untuk ikon */
+}
+
+.nav-link-sub:hover, 
+.active-sub {
+    color: var(--primary-cyan) !important;
+    font-weight: 600;
+    background-color: var(--cyan-light);
+}
+
+.nav-link-sub:hover i,
+.active-sub i {
+    transform: scale(1.15); /* Ikon sedikit membesar saat dihover/aktif */
+}
+
+/* Icon Rotate Animation */
+.transition-rotate { transition: transform 0.3s ease; }
+[aria-expanded="true"] .transition-rotate { transform: rotate(180deg); }
+
+/* Avatar & Buttons */
+.avatar-sm { width: 35px; height: 35px; font-size: 1.1rem; }
+.btn-logout-sigma {
+    background: linear-gradient(135deg, #f87171, #ef4444);
+    color: white; border: none; font-size: 0.85rem; font-weight: 600; border-radius: 8px; transition: 0.3s ease;
+}
+.btn-logout-sigma:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25); color: white; }
+
+/* Responsive */
+@media (max-width: 992px) {
+    .sidebar-sigma { transform: translateX(-100%); }
+    .main-content { margin-left: 0 !important; width: 100%; }
+}

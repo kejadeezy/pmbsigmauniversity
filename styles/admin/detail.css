@@ -1,0 +1,166 @@
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --dark-blue: #1e293b;
+    --text-dark: #334155;
+    --text-muted: #64748b;
+}
+
+/* ===== BACKGROUND BODY ===== */
+body {
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+}
+
+.dashboard-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== HERO HEADER ===== */
+.hero-card {
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.greet-detail {
+    background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+}
+
+.text-dark-blue {
+    color: #0f172a !important;
+}
+
+.text-cyan {
+    color: #0891b2 !important;
+}
+
+.icon-box-header {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Ornamen */
+.circle-ornament {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+    z-index: 0;
+}
+.ornament-1 { width: 180px; height: 180px; top: -80px; right: -30px; }
+.ornament-2 { width: 80px; height: 80px; bottom: -20px; left: 10%; }
+
+/* ===== MAIN CARD (GLASSMORPHISM) ===== */
+.main-card {
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* ===== INFO SECTION ===== */
+.info-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.info-value {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--dark-blue);
+}
+
+/* ===== PHOTO BOX ===== */
+.photo-box {
+    background: #f8fafc;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+}
+
+.photo-box img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.empty-photo {
+    height: 200px;
+    border: 2px dashed #cbd5e1;
+}
+
+/* ===== STATUS BOX ===== */
+.status-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.status-seleksi {
+    background: rgba(30, 60, 114, 0.1);
+    color: #1e3c72;
+    border: 1px solid rgba(30, 60, 114, 0.2);
+}
+
+.status-lulus {
+    background: rgba(16, 185, 129, 0.15);
+    color: #047857;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.status-tidak-lulus {
+    background: rgba(239, 68, 68, 0.15);
+    color: #b91c1c;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+/* ===== FILE BOX ===== */
+.file-box {
+    background: #f8fafc;
+    border: 2px dashed #cbd5e1;
+    border-radius: 16px;
+    transition: border-color 0.3s;
+}
+.file-box:hover {
+    border-color: #06b6d4;
+}
+
+.btn-outline-cyan {
+    border: 2px solid #06b6d4;
+    color: #0891b2;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-cyan:hover {
+    background: #06b6d4;
+    color: white;
+}
+
+/* Override Action Buttons untuk hover effect */
+.btn-success:hover { transform: translateY(-2px); box-shadow: 0 8px 15px rgba(25, 135, 84, 0.3) !important; }
+.btn-danger:hover { transform: translateY(-2px); box-shadow: 0 8px 15px rgba(220, 53, 69, 0.3) !important; }
+.btn-secondary:hover { transform: translateY(-2px); box-shadow: 0 8px 15px rgba(108, 117, 125, 0.3) !important; }
+
+/* MEDIA PRINT OVERRIDE */
+@media print {
+    body { background: white !important; }
+    .hero-card, .btn, nav, footer { display: none !important; }
+    .main-card { box-shadow: none !important; border: 1px solid #ccc !important; }
+}

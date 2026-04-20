@@ -1,0 +1,241 @@
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --cyan-dark: #0891b2;
+    --emerald: #10b981;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --danger: #ef4444;
+}
+
+/* Reset & Base Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    background-attachment: fixed;
+    color: var(--text-dark);
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Header Ujian Styling (Hero Card Style) */
+.header-ujian {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: white;
+    padding: 24px 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Tambahan Ornamen untuk Header Ujian agar senada */
+.header-ujian::before {
+    content: '';
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    top: -50px;
+    right: -20px;
+}
+
+.header-icon {
+    width: 55px;
+    height: 55px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.user-badge {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 50rem; /* Bentuk pill */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+/* Cards Styling (Glassmorphism) */
+.card-ujian {
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.sticky-box {
+    position: sticky;
+    top: 20px;
+    z-index: 10;
+}
+
+/* Timer Styling */
+.timer-label {
+    font-weight: 600;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.timer-box {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cyan-dark);
+    background: #f8fafc;
+    border: 2px dashed #cbd5e1;
+    border-radius: 16px;
+    padding: 10px;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Animasi saat waktu hampir habis */
+.timer-warning {
+    color: var(--danger) !important;
+    border-color: var(--danger) !important;
+    background: #fef2f2 !important;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); box-shadow: 0 0 15px rgba(239, 68, 68, 0.2); }
+    100% { transform: scale(1); }
+}
+
+.alert-light-warning {
+    background-color: rgba(245, 158, 11, 0.1);
+    color: #b45309;
+    border: 1px solid rgba(253, 230, 138, 0.5);
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+/* Button Selesai (Cyan Gradient & Pill Shape) */
+.btn-selesai {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    color: white;
+    border: none;
+    border-radius: 50rem;
+    font-weight: 700;
+    padding: 14px;
+    transition: all 0.3s ease;
+}
+
+.btn-selesai:hover {
+    background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(6, 182, 212, 0.3);
+}
+
+/* Typography Soal */
+.soal-container {
+    position: relative;
+}
+
+.soal-nomor {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+    color: var(--text-dark);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.soal-teks {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Pilihan Jawaban (Interactive Cards) */
+.option-wrapper {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.option-wrapper:hover {
+    background: #f8fafc;
+    border-color: #94a3b8;
+    transform: translateX(5px); /* Memberikan efek hover maju sedikit */
+}
+
+.custom-radio {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    margin-top: 0;
+    accent-color: var(--cyan-dark); /* Mengubah warna radio bawaan browser */
+}
+
+.custom-radio:checked {
+    background-color: var(--cyan-dark);
+    border-color: var(--cyan-dark);
+}
+
+/* Efek Highlight saat radio button dipilih (:has pseudo-class modern) */
+.option-wrapper:has(input[type="radio"]:checked) {
+    background: rgba(6, 182, 212, 0.05);
+    border-color: #06b6d4;
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.15);
+    transform: translateX(5px);
+}
+
+.option-wrapper label {
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+.option-wrapper:has(input[type="radio"]:checked) label {
+    color: var(--cyan-dark);
+    font-weight: 600;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .header-ujian {
+        padding: 20px;
+        text-align: center;
+    }
+    .user-badge {
+        width: 100%;
+        text-align: center !important;
+        margin-top: 15px;
+    }
+    .ps-md-5 {
+        padding-left: 0 !important;
+        margin-top: 15px;
+    }
+    .timer-box {
+        font-size: 2rem;
+    }
+}

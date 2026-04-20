@@ -1,0 +1,141 @@
+/* ===== VARIABEL WARNA ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --sigma-cyan-dark: #0891b2;
+    --sigma-yellow: #fddb3a;
+    --text-dark: #0f172a;
+    --text-muted: #64748b;
+    --bg-gradient: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+}
+
+body {
+    background: var(--bg-gradient);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== CONTAINER MELEBAR ===== */
+.form-container-wide {
+    max-width: 1100px;
+    margin: 10px auto;
+}
+
+/* ===== CARD DESIGN ===== */
+.form-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.form-circle-bg {
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 200px;
+    height: 200px;
+    background: var(--sigma-cyan);
+    filter: blur(80px);
+    opacity: 0.2;
+}
+
+/* ===== GROUP BOX (TWO COLUMN) ===== */
+.group-box {
+    background: rgba(248, 250, 252, 0.6);
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.group-box:hover {
+    background: #ffffff;
+    border-color: var(--sigma-cyan);
+}
+
+.group-title {
+    font-weight: 800;
+    color: var(--sigma-cyan-dark);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 12px;
+}
+
+/* ===== FORM ELEMENTS ===== */
+.form-title { color: var(--text-dark); font-size: 1.7rem; }
+.form-subtitle { font-size: 0.85rem; color: var(--text-muted); }
+
+.form-label {
+    font-weight: 700;
+    font-size: 0.75rem;
+    color: #475569;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.form-control, .form-select, .input-group-text {
+    border-radius: 10px;
+    padding: 9px 14px;
+    font-size: 0.9rem;
+    border: 1.5px solid #cbd5e1;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--sigma-cyan);
+    box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.1);
+}
+
+/* ===== CHECKBOX KONFIRMASI ===== */
+.confirmation-box {
+    background: #f8fafc;
+    border: 1.5px dashed #cbd5e1;
+    color: #334155;
+    transition: 0.3s;
+}
+
+.form-check-input {
+    width: 1.3em;
+    height: 1.3em;
+    cursor: pointer;
+    border: 2px solid #cbd5e1;
+}
+
+.form-check-input:checked {
+    background-color: var(--sigma-cyan);
+    border-color: var(--sigma-cyan);
+}
+
+/* ===== BUTTON SIMPAN ===== */
+.btn-sigma-submit {
+    background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-sigma-submit:hover:not(:disabled) {
+    transform: translateY(-3px);
+    background: #000;
+    color: var(--sigma-yellow);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Gaya Button saat Mati (Disabled) */
+.btn-sigma-submit:disabled {
+    background: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+.text-cyan { color: var(--sigma-cyan-dark) !important; }
+.bg-soft-cyan { background-color: rgba(6, 182, 212, 0.1); }
+
+/* Mobile Stack */
+@media (max-width: 991px) {
+    .form-container-wide { max-width: 100%; }
+}

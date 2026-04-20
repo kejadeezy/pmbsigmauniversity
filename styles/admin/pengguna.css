@@ -1,0 +1,186 @@
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --dark-blue: #0f172a;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+}
+
+/* ===== BACKGROUND BODY ===== */
+body {
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+}
+
+.dashboard-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== HERO HEADER ===== */
+.hero-card {
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.greet-pengguna {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Biru elegan */
+}
+
+.text-dark-blue {
+    color: #1e3c72 !important;
+}
+
+.text-cyan {
+    color: #0891b2 !important;
+}
+
+.icon-box-header {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Ornamen */
+.circle-ornament {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    z-index: 0;
+}
+.ornament-1 { width: 180px; height: 180px; top: -80px; right: -30px; }
+.ornament-2 { width: 80px; height: 80px; bottom: -20px; left: 10%; }
+
+/* ===== MAIN CARD (GLASSMORPHISM) ===== */
+.main-card {
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* ===== FORM CUSTOMIZATION ===== */
+.input-group-text {
+    border: 1px solid #e2e8f0;
+}
+
+.custom-input {
+    border: 1px solid #e2e8f0;
+    font-size: 0.9rem;
+    box-shadow: none !important;
+    background: #f8fafc;
+}
+
+.custom-input:focus {
+    border-color: #06b6d4;
+    background: #ffffff;
+}
+
+.input-group:focus-within .input-group-text,
+.input-group:focus-within .custom-input {
+    border-color: #06b6d4;
+}
+
+.btn-cyan {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-cyan:hover {
+    background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(6, 182, 212, 0.3);
+}
+
+/* ===== TABLE STYLING ===== */
+.custom-table {
+    border-collapse: separate;
+    border-spacing: 0 5px;
+}
+
+.custom-table thead th {
+    border-bottom: none;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding-bottom: 10px;
+}
+
+.custom-table tbody tr {
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-table tbody tr:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+}
+
+.custom-table tbody td {
+    border: none;
+    padding: 10px 12px;
+    vertical-align: middle;
+}
+
+.custom-table tbody td:first-child { border-top-left-radius: 12px; border-bottom-left-radius: 12px; }
+.custom-table tbody td:last-child { border-top-right-radius: 12px; border-bottom-right-radius: 12px; }
+
+/* ===== BADGES ===== */
+.badge-role {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+}
+
+.role-admin {
+    background: rgba(245, 158, 11, 0.15); /* Soft Yellow/Orange */
+    color: #d97706;
+}
+
+.role-user {
+    background: rgba(6, 182, 212, 0.15); /* Soft Cyan */
+    color: #0891b2;
+}
+
+/* ===== PAGINATION CUSTOM ===== */
+.custom-pagination .page-link {
+    border: none;
+    color: #64748b;
+    border-radius: 8px;
+    margin: 0 3px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.custom-pagination .page-link:hover {
+    background-color: rgba(6, 182, 212, 0.1);
+    color: #0891b2;
+}
+
+.custom-pagination .page-item.active .page-link {
+    background-color: #06b6d4 !important; 
+    color: white !important; 
+    box-shadow: 0 4px 10px rgba(6, 182, 212, 0.3);
+}
+
+.custom-pagination .page-item:first-child .page-link,
+.custom-pagination .page-item:last-child .page-link {
+    background-color: #f1f5f9;
+}

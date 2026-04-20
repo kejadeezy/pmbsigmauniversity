@@ -1,0 +1,164 @@
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --cyan-dark: #0891b2;
+    --emerald: #10b981;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+}
+
+/* Reset & Base Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Disamakan dengan background index/dashboard */
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-dark);
+}
+
+.login-wrapper {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Card Styling (Efek Glassmorphism) */
+.login-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Icon Header Styling (Diselaraskan ke tema Cyan) */
+.icon-circle {
+    width: 65px;
+    height: 65px;
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    box-shadow: 0 8px 16px rgba(6, 182, 212, 0.25);
+    margin-bottom: 15px;
+}
+
+/* Typography */
+.login-title {
+    text-align: center;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    font-size: 1.6rem;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+/* Label & Input Styling */
+.custom-label {
+    font-weight: 600;
+    color: var(--text-dark);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.custom-input-group {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+    transition: all 0.2s ease;
+    background: #ffffff;
+}
+
+/* Menghilangkan border default bootstrap di dalam input group */
+.custom-input-group .input-group-text,
+.custom-input-group .form-control {
+    border: none;
+    background: transparent;
+    padding: 14px 15px;
+    box-shadow: none;
+}
+
+.custom-input-group .form-control {
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.custom-input-group .form-control::placeholder {
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+/* Efek Focus pada Input Group (Menyala dengan warna Cyan) */
+.custom-input-group:focus-within {
+    border-color: #06b6d4;
+    box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.15);
+}
+
+.custom-input-group:focus-within .input-group-text {
+    color: #0891b2 !important;
+}
+
+/* Alert Styling */
+.alert {
+    border-radius: 12px;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #b91c1c;
+}
+
+/* Button Styling (Gradient Cyan & Bentuk Rounded-Pill) */
+.btn-sigma {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    border: none;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 50rem; /* Mengubah jadi kapsul agar sama dengan halaman lain */
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-sigma:hover {
+    background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(6, 182, 212, 0.3);
+}
+
+.btn-sigma:active {
+    transform: translateY(0);
+}
+
+/* Back Link */
+.back-link {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: #0891b2;
+}

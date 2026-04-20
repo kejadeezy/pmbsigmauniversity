@@ -1,0 +1,154 @@
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --admin-primary: #1e3c72;
+    --admin-secondary: #2a5298;
+    --sigma-yellow: #fddb3a;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+}
+
+/* ===== BACKGROUND BODY ===== */
+body {
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+}
+
+.dashboard-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== HERO HEADER ===== */
+.hero-card {
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.greet-admin {
+    background: linear-gradient(135deg, var(--admin-primary) 0%, var(--admin-secondary) 100%);
+}
+
+.text-admin-primary {
+    color: var(--admin-primary) !important;
+}
+
+.text-cyan {
+    color: #0891b2 !important;
+}
+
+.icon-box-header {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Ornamen Lingkaran Kaca */
+.circle-ornament {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    z-index: 0;
+}
+
+.ornament-1 { width: 180px; height: 180px; top: -80px; right: -30px; }
+.ornament-2 { width: 80px; height: 80px; bottom: -20px; left: 10%; }
+
+/* ===== MAIN CARD (GLASSMORPHISM) ===== */
+.main-card {
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* ===== TABLE STYLING ===== */
+.custom-table {
+    border-collapse: separate;
+    border-spacing: 0 6px;
+}
+
+.custom-table thead th {
+    border-bottom: none;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding-bottom: 10px;
+}
+
+.custom-table tbody tr {
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-table tbody tr:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+}
+
+.custom-table tbody td {
+    border: none;
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.custom-table tbody td:first-child { border-top-left-radius: 12px; border-bottom-left-radius: 12px; }
+.custom-table tbody td:last-child { border-top-right-radius: 12px; border-bottom-right-radius: 12px; }
+
+/* ===== BADGES & BUTTONS ===== */
+.badge-kunci {
+    background: var(--sigma-yellow);
+    color: #000;
+    font-weight: 800;
+    padding: 6px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    min-width: 32px;
+}
+
+.btn-warning {
+    background-color: var(--sigma-yellow);
+    border: none;
+    color: #000;
+}
+
+.btn-warning:hover {
+    background-color: #f6d32d;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(253, 219, 58, 0.3) !important;
+}
+
+.btn-outline-cyan {
+    border: 1px solid #06b6d4;
+    color: #0891b2;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-cyan:hover {
+    background: #06b6d4;
+    color: white;
+}
+
+.btn-outline-danger {
+    border: 1px solid #ef4444;
+    color: #dc2626;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+    background: #ef4444;
+    color: white;
+}

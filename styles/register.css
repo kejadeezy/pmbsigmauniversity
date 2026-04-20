@@ -1,0 +1,173 @@
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --sigma-cyan: #00c6cf;
+    --cyan-dark: #0891b2;
+    --emerald: #10b981;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+}
+
+/* ===== REGISTER GLOBAL ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Background disamakan dengan seluruh halaman */
+    background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 50%, #10b981 100%);
+    background-attachment: fixed;
+    color: var(--text-dark);
+    min-height: 100vh;
+    margin: 0;
+}
+
+.register-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 40px 15px; /* Memberikan ruang atas bawah di mobile */
+}
+
+.text-sm {
+    font-size: 0.9rem;
+}
+
+.text-cyan {
+    color: var(--cyan-dark) !important;
+}
+
+/* ===== CARD STYLE (GLASSMORPHISM) ===== */
+.register-card {
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15) !important;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    overflow: hidden; /* Penting: agar warna panel kiri tidak keluar dari lengkungan radius */
+}
+
+/* ===== BAGIAN KIRI (ILUSTRASI) ===== */
+.register-left {
+    /* Gradient gelap agar kontras dengan form putih dan background cerah */
+    background: linear-gradient(135deg, #cdd8f1 0%, #1267f0 100%);
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+/* Aksen bulatan dekoratif di background kiri */
+.register-left::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    top: -100px;
+    left: -100px;
+    backdrop-filter: blur(5px);
+}
+
+.register-left::after {
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    bottom: -50px;
+    right: -50px;
+    backdrop-filter: blur(5px);
+}
+
+/* ===== FORM STYLING ===== */
+.form-label {
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.input-group-custom {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Posisi Ikon di dalam input */
+.input-icon {
+    position: absolute;
+    left: 16px;
+    color: #94a3b8;
+    font-size: 1.1rem;
+    z-index: 10;
+    pointer-events: none; /* Agar ikon tidak menghalangi klik ke input */
+    transition: color 0.3s ease;
+}
+
+.form-control-custom {
+    padding: 14px 16px 14px 45px !important; /* Spasi kiri dilebarkan */
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-shadow: none !important;
+}
+
+/* Efek saat input sedang diketik */
+.form-control-custom:focus {
+    background-color: #ffffff;
+    border-color: #06b6d4;
+    box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.15) !important;
+    outline: none;
+}
+
+/* Efek ikon menyala (berwarna cyan) saat input diklik */
+.input-group-custom:focus-within .input-icon {
+    color: #0891b2;
+}
+
+.form-control-custom::placeholder {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+/* ===== BUTTON (PILL SHAPE & GRADIENT) ===== */
+.btn-register {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 50rem; /* Bentuk pill (kapsul) */
+    padding: 14px 20px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-register:hover {
+    background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(6, 182, 212, 0.3);
+    color: #ffffff;
+}
+
+.btn-register:active {
+    transform: translateY(0);
+}
+
+/* ===== LINK ===== */
+.hover-link {
+    font-weight: 600;
+    color: #0891b2;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+
+.hover-link:hover {
+    color: #0e7490;
+    text-decoration: underline !important;
+}   
